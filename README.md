@@ -2,6 +2,10 @@
 
 Port Checker A portable Windows application for testing TCP port connectivity, diagnosing network and firewall issues, and verifying service availability.
 
+## Screenshot
+
+![Port Checker](/Images/Screenshot.png)
+
 ## Features
 
 - TCP Port Connectivity Check
