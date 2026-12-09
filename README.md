@@ -1,6 +1,6 @@
-# KK Port Checker
+# Port Checker
 
-A portable Windows application for testing TCP port connectivity, diagnosing network and firewall issues, and verifying service availability.
+Port Checker A portable Windows application for testing TCP port connectivity, diagnosing network and firewall issues, and verifying service availability.
 
 ## Features
 
@@ -29,7 +29,7 @@ A portable Windows application for testing TCP port connectivity, diagnosing net
 Target:
 
 ```
-192.168.1.100
+host.com.my
 ```
 
 Port:
