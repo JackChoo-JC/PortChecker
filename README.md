@@ -33,19 +33,19 @@ Port Checker A portable Windows application for testing TCP port connectivity, d
 Target:
 
 ```
-host.com.my
+google.com
 ```
 
 Port:
 
 ```
-1433
+80
 ```
 
 Result:
 
 ```
-TCP Port Open
+Status - Open
 ```
 
 ## Common Use Cases
