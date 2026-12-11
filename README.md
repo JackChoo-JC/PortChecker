@@ -22,7 +22,7 @@ Port Checker A portable Windows application for testing TCP port connectivity, d
 
 ## Usage
 
-1. Launch KK Port Checker.
+1. Launch Port Checker.
 2. Enter the target IP address or hostname.
 3. Enter the port number.
 4. Click Check.
