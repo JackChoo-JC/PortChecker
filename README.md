@@ -4,7 +4,7 @@ Port Checker A portable Windows application for testing TCP port connectivity, d
 
 ## Screenshot
 
-![Port Checker](/Images/Screenshot.png)
+![Port Checker](/Screenshot.png)
 
 ## Features
 
